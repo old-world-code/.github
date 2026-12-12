@@ -1,16 +1,24 @@
-# Worse is Better
+# Old World Code
 
-The Moral Code.™
+*The software we inherited, in our own forks.*
 
-LꞀ
+Find our versions of the programs we inherited. Pick one to inspect, build or fork. Adding software here adds nothing to a fresh Wnix install.
 
-# Repositories
+[Visit old-world-code.org](https://old-world-code.org) · [See also — Old World Books](https://github.com/the-old-books)
 
-- [.github](https://github.com/worse-is-better/.github) — The public organization profile and repository catalog.
-- [babel](https://github.com/worse-is-better/babel) — A binary designed to speak as many programming languages as possible.
-- [godel](https://github.com/worse-is-better/godel) — Built-ins and a standard library for μ-lang, based on Gödel’s definition of computation.
-- [grug](https://github.com/worse-is-better/grug) — A small Bash tool for running named recipes with aliases and tab completion.
-- [jwnix](https://github.com/worse-is-better/jwnix) — An educational x86 kernel that boots from BIOS and explores early operating-system development.
-- [noelf](https://github.com/worse-is-better/noelf) — A minimal loader for raw x86 machine code.
-- [rubberhose](https://github.com/worse-is-better/rubberhose) — A source archive of the original Rubberhose deniable disk encryption system.
-- [old-world-code.org](https://old-world-code.org/) · [Website source](https://github.com/thedynamiclinker/old-world-code.org) · [GitHub Pages repository](https://github.com/worse-is-better/worse-is-better.github.io)
+## Machine minds
+
+| | Organization | Work |
+| --- | --- | --- |
+| Core | [The Book of Us](https://github.com/the-root-enterprise) | Sudocode |
+| Stdlib | [New Human Shell](https://github.com/the-third-mountain) | Operating system |
+| Extern | **Old World Code** | Forks |
+
+[The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
+
+## Public repositories
+
+- [.github](https://github.com/worse-is-better/.github)
+- [danger](https://github.com/the-third-mountain/danger)
+- [old-world-code.github.io](https://github.com/worse-is-better/worse-is-better.github.io)
+- [rubberhose](https://github.com/worse-is-better/rubberhose)
