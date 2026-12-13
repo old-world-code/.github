@@ -12,11 +12,14 @@ The software we inherited. Pick a program to inspect, build or fork.
 
 ## Repositories
 
+- [babel](https://github.com/old-world-code/babel)
 - [cpython](https://github.com/old-world-code/cpython)
 - [danger](https://github.com/old-world-code/danger)
 - [git](https://github.com/old-world-code/git)
+- [jwnix](https://github.com/old-world-code/jwnix)
 - [ken](https://github.com/old-world-code/ken)
 - [linux-0.01](https://github.com/old-world-code/linux-0.01)
+- [noelf](https://github.com/old-world-code/noelf)
 - [rubberhose](https://github.com/old-world-code/rubberhose)
 - [unix](https://github.com/old-world-code/unix)
 - [unix-man-1971](https://github.com/old-world-code/unix-man-1971)
