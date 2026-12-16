@@ -24,4 +24,3 @@ The software we inherited. Pick a program to inspect, build or fork.
 - [unix](https://github.com/old-world-code/unix)
 - [unix-man-1971](https://github.com/old-world-code/unix-man-1971)
 - [unix-v1](https://github.com/old-world-code/unix-v1)
-- [zero-to-ix](https://github.com/old-world-code/zero-to-ix)
